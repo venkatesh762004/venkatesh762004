@@ -8,11 +8,7 @@
   Building and practicing real-world cloud infrastructure and deployment projects.
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=venkatesh762004&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
 
----
 
 ## 👨‍💻 About Me
 
