@@ -1,165 +1,173 @@
+&#x20;\<div align="center">
 
-<h1 align="center">Hi 👋, I'm Naga Venkatesh Thotakura</h1>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=240&color=0:080B18,45:172554,100:4338CA&text=Naga%20Venkatesh%20Thotakura&fontColor=FFFFFF&fontSize=38&fontAlignY=45&animation=fadeIn&stroke=38BDF8&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=240\&color=0:080B18,45:172554,100:4338CA\&text=Naga%20Venkatesh%20Thotakura\&fontColor=FFFFFF\&fontSize=38\&fontAlignY=45\&animation=fadeIn\&stroke=38BDF8\&strokeWidth=1)" />
 
-<h3 align="center">DevOps & Cloud Engineer | AWS | Terraform | Kubernetes | Docker | CI/CD</h3>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=CLOUD+%26+DEVOPS+ENGINEER;AWS+%7C+TERRAFORM+%7C+KUBERNETES;AUTOMATE.+DEPLOY.+MONITOR.+IMPROVE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=CLOUD+%26+DEVOPS+ENGINEER;AWS+%7C+TERRAFORM+%7C+KUBERNETES;AUTOMATE.+DEPLOY.+MONITOR.+IMPROVE)." />
 
-<p align="center">
-  Passionate about Cloud Computing, DevOps Engineering, Infrastructure Automation, and CI/CD.
-  Building and practicing real-world cloud infrastructure and deployment projects.
-</p>
+\<br/>
 
+\<a href="[https://github.com/venkatesh762004](https://github.com/venkatesh762004)">
+\<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/](https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="mailto\:t.venkatesh0706\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact%20Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-7C3AED?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
 
+**Hyderabad, India** · **B.Tech Graduate** · **Open to Cloud & DevOps Opportunities**
 
-## 👨‍💻 About Me
-
-- ☁️ Interested in Cloud Computing and DevOps Engineering.
-- 🔭 Currently working on **Optimized Serverless E-Commerce Architecture on AWS**.
-- 🌱 Currently learning **AWS, Terraform, Kubernetes, ArgoCD and GitOps**.
-- ⚙️ Practicing Infrastructure as Code and CI/CD automation.
-- 🐳 Working with Docker, Jenkins, GitHub Actions and Linux.
-- 🚀 Building cloud infrastructure and automation projects.
-- 🤝 Open to collaborating on Cloud & DevOps projects.
-- 💬 Ask me about AWS, Linux, Docker, Kubernetes, Terraform, Jenkins and GitHub Actions.
-- 📫 Reach me at: **t.venkatesh0706@gmail.com**
-- 🌍 Based in India.
+\</div>
 
 ---
 
-## 🛠️ Technical Skills
+### `01 / WHO AM I`
 
-### ☁️ Cloud Platforms
+```bash
+venkatesh@cloud:~$ whoami
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure" />
-</p>
+Cloud & DevOps Engineer
+Focused on building, automating and managing
+reliable cloud infrastructure.
 
-### ⚙️ DevOps & Automation
+venkatesh@cloud:~$ cat interests.txt
 
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,githubactions,ansible" />
-</p>
+> AWS Cloud Infrastructure
+> Infrastructure as Code
+> Containers & Kubernetes
+> CI/CD Automation
+> Monitoring & Linux Administration
+```
 
-### 💻 Programming & Scripting
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,bash,js" />
-</p>
-
-### 🐧 Operating Systems & Version Control
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,github" />
-</p>
-
-### 📊 Monitoring & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,postgres,mongodb,mysql" />
-</p>
-
-### 🌐 Web Technologies & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,nodejs,express,nginx,postman,vscode" />
-</p>
+I enjoy turning infrastructure challenges into practical solutions. I learn by building projects, troubleshooting deployments, and experimenting with cloud-native technologies.
 
 ---
 
-## 🚀 Featured Projects
+### `02 / TECHNOLOGY STACK`
 
-### 1. Kubernetes Ingress Path-Based Deployment
+\<div align="center">
 
-- Practiced deploying applications on Amazon EKS.
-- Configured NGINX Ingress Controller.
-- Implemented path-based routing for multiple application services.
+**CLOUD**
 
-🔗 [View Project](https://github.com/venkatesh762004/Kubernetes-Ingress-Path-Based-Deployment)
+\<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" />
 
-### 2. Multi-Tier AWS E-Commerce Application
+**INFRASTRUCTURE & AUTOMATION**
 
-- Designed a multi-tier AWS infrastructure.
-- Configured VPC, public and private subnets.
-- Used Terraform for infrastructure provisioning.
-- Configured remote Terraform state management.
+\<img src="[https://skillicons.dev/icons?i=terraform,ansible,jenkins,githubactions](https://skillicons.dev/icons?i=terraform,ansible,jenkins,githubactions)" />
 
-🔗 [View Project](https://github.com/venkatesh762004/multi-tier-aws-ecommerce)
+**CONTAINERS & ORCHESTRATION**
 
-### 3. GitHub Actions Practice
+\<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" />
 
-- Practiced CI/CD automation using GitHub Actions.
-- Configured AWS authentication using OIDC.
-- Automated Terraform workflows.
+**SYSTEMS & DEVELOPMENT**
 
-🔗 [View Project](https://github.com/venkatesh762004/github-actions-practice)
+\<img src="[https://skillicons.dev/icons?i=linux,python,bash,git,github,java](https://skillicons.dev/icons?i=linux,python,bash,git,github,java)" />
 
-### 4. Static Website Deployment on AWS S3
+\</div>
 
-- Practiced static website hosting using Amazon S3.
-- Automated deployment using GitHub Actions.
-- Configured AWS access through OIDC.
-
-🔗 [View Project](https://github.com/venkatesh762004/s3-static-website-deployment)
-
-### 5. Ansible Monitoring Stack Automation
-
-- Practiced infrastructure configuration using Ansible.
-- Worked on monitoring stack automation.
-
-🔗 [View Project](https://github.com/cloudvenky/ansible-monitoring-stack-automation)
-
-### 6. SonarQube Code Quality Automation
-
-- Practiced automated code quality analysis.
-- Integrated SonarQube with CI/CD workflows.
-
-🔗 [View Project](https://github.com/venkatesh762004/automated-code-quality-sonarqube)
+**AWS Services:** EC2 · VPC · S3 · IAM · RDS · Route 53 · ALB · CloudWatch · Lambda · API Gateway · CloudFront · DynamoDB · Cognito · SQS
 
 ---
 
-## 📊 GitHub Statistics
+### `03 / SELECTED PROJECTS`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=venkatesh762004&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venkatesh762004&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=venkatesh762004&theme=tokyonight&hide_border=true" />
-</p>
+**01 — Serverless E-Commerce on AWS**
+
+A serverless application built with AWS managed services and Terraform.
+
+`AWS Lambda` `API Gateway` `Cognito` `DynamoDB` `S3` `CloudFront` `SQS`
+
+[↗ Explore Repository](https://github.com/venkatesh762004/optimized-serverless-ecommerce-aws)
+
+\</td> \<td width="50%" valign="top">
+
+**02 — Kubernetes Ingress Deployment**
+
+Path-based application routing using Amazon EKS and NGINX Ingress.
+
+`EKS` `Kubernetes` `NGINX` `ECR`
+
+[↗ Explore Repository](https://github.com/venkatesh762004/Kubernetes-Ingress-Path-Based-Deployment)
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+**03 — Terraform AWS OIDC CI/CD**
+
+GitHub Actions authentication to AWS using OpenID Connect and Terraform.
+
+`Terraform` `AWS IAM` `GitHub Actions` `OIDC`
+
+[↗ Explore Repository](https://github.com/venkatesh762004/terraform-aws-oidc-cicd)
+
+\</td> \<td width="50%" valign="top">
+
+**04 — Ansible Monitoring Stack**
+
+Infrastructure automation and Node Exporter monitoring setup.
+
+`Ansible` `Linux` `Node Exporter` `Grafana`
+
+[↗ Explore Repository](https://github.com/venkatesh762004/ansible-monitoring-stack)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+**05 — FoodieX Docker Website**
+
+A static website containerized with Docker and served using NGINX on EC2.
+
+`Docker` `NGINX` `EC2` `Linux`
+
+[↗ Explore Repository](https://github.com/venkatesh762004/foodiex-docker-static-website)
+
+\</td>
+\<td width="50%" valign="top">
+
+**CURRENT FOCUS**
+
+Continuously improving my practical knowledge of cloud infrastructure, Kubernetes, automation, and deployment workflows.
+
+`Learn` `Build` `Troubleshoot` `Improve`
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🏆 GitHub Trophies
+### `04 / GITHUB ACTIVITY`
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=venkatesh762004&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+\<div align="center">
 
----
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=venkatesh762004&show_icons=true&hide_border=true&bg_color=080B18&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=venkatesh762004\&show_icons=true\&hide_border=true\&bg_color=080B18\&title_color=38BDF8\&icon_color=818CF8\&text_color=CBD5E1)" />
 
-## 🤝 Connect With Me
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=venkatesh762004&layout=compact&hide_border=true&bg_color=080B18&title_color=38BDF8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=venkatesh762004\&layout=compact\&hide_border=true\&bg_color=080B18\&title_color=38BDF8\&text_color=CBD5E1)" />
 
-<p align="left">
-  <a href="https://github.com/venkatesh762004">
-    <img src="https://skillicons.dev/icons?i=github" width="40" />
-  </a>
-</p>
+\<img width="90%" src="[https://github-readme-activity-graph.vercel.app/graph?username=venkatesh762004&bg_color=080B18&color=38BDF8&line=6366F1&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=venkatesh762004\&bg_color=080B18\&color=38BDF8\&line=6366F1\&point=FFFFFF\&area=true\&hide_border=true)" />
 
-- **GitHub:** [venkatesh762004](https://github.com/venkatesh762004)
-- **LinkedIn:** [[Add your actual LinkedIn profile URL here](https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/)].
+\</div>
 
 ---
 
-## 🎯 Career Goal
+### `05 / LET'S CONNECT`
 
-To grow as a DevOps & Cloud Engineer by building practical cloud infrastructure, automating deployment workflows, and continuously improving my skills in AWS, Infrastructure as Code, Kubernetes and CI/CD.
+\<div align="center">
 
----
+**Building my career one deployment at a time.**
 
-<p align="center">
-  <b>⚡ Learn | Build | Automate | Deploy | Improve</b>
-</p>
+Open to entry-level opportunities in Cloud Engineering, DevOps, Cloud Support and SRE.
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories.
-</p>
+\<a href="[https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/](https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/)">LINKEDIN\</a>   •  
+\<a href="[https://github.com/venkatesh762004](https://github.com/venkatesh762004)">GITHUB\</a>   •  
+\<a href="mailto\:t.venkatesh0706\@gmail.com">EMAIL\</a>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:4338CA,50:172554,100:080B18&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4338CA,50:172554,100:080B18\&height=110\&section=footer)" />
+
+\</div>
