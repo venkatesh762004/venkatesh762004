@@ -143,14 +143,10 @@
   <a href="https://github.com/venkatesh762004">
     <img src="https://skillicons.dev/icons?i=github" width="40" />
   </a>
-  <a href="mailto:t.venkatesh0706@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" width="40" />
-  </a>
 </p>
 
 - **GitHub:** [venkatesh762004](https://github.com/venkatesh762004)
-- **Email:** t.venkatesh0706@gmail.com
-- **LinkedIn:** Add your actual LinkedIn profile URL here.
+- **LinkedIn:** [[Add your actual LinkedIn profile URL here](https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/)].
 
 ---
 
