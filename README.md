@@ -1,6 +1,5 @@
 # Naga Venkatesh Thotakura
 
-```html
 <div align="center">
 
 <!-- HERO BANNER -->
@@ -10,7 +9,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=CLOUD+%26+DEVOPS+ENGINEER;AWS+%7C+TERRAFORM+%7C+KUBERNETES;INFRASTRUCTURE+%7C+AUTOMATION+%7C+CLOUD" />
 
 </div>
-```
 
 **HYDERABAD, INDIA** &nbsp; | &nbsp; **B.TECH GRADUATE** &nbsp; | &nbsp; **OPEN TO OPPORTUNITIES**
 
