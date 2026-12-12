@@ -1,15 +1,54 @@
-# Naga Venkatesh Thotakura
+<!-- PROFILE HEADER -->
 
-<div align="center">
+<table border="0" width="100%">
+<tr>
+<td width="65%" valign="middle">
 
-<!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,40:172554,75:1E3A8A,100:0891B2&text=NAGA%20VENKATESH%20THOTAKURA&fontColor=FFFFFF&fontSize=34&fontAlignY=43&animation=fadeIn&stroke=38BDF8&strokeWidth=1" />
+<h1>NAGA VENKATESH THOTAKURA</h1>
 
-<!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=CLOUD+%26+DEVOPS+ENGINEER;AWS+%7C+TERRAFORM+%7C+KUBERNETES;INFRASTRUCTURE+%7C+AUTOMATION+%7C+CLOUD" />
+<h3>Cloud & DevOps Engineer</h3>
 
-</div>
+<p>
+Designing cloud infrastructure, automating deployments
+and building reliable solutions using modern technologies.
+</p>
 
+<p>
+<b>Hyderabad, India</b> &nbsp; | &nbsp; B.Tech Graduate
+</p>
+
+<a href="https://github.com/venkatesh762004">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+</a>
+<a href="https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
+</a>
+<a href="mailto:t.venkatesh0706@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white">
+</a>
+
+</td>
+
+<td width="35%" align="center" valign="middle">
+
+<img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,linux,jenkins&perline=3" width="180">
+
+<h4>CLOUD • AUTOMATION • OPERATIONS</h4>
+
+</td>
+</tr>
+</table>
+
+<hr>
+
+<p align="center">
+<b>AWS</b> &nbsp; • &nbsp;
+<b>TERRAFORM</b> &nbsp; • &nbsp;
+<b>DOCKER</b> &nbsp; • &nbsp;
+<b>KUBERNETES</b> &nbsp; • &nbsp;
+<b>LINUX</b>
+</p>
+```
 **HYDERABAD, INDIA** &nbsp; | &nbsp; **B.TECH GRADUATE** &nbsp; | &nbsp; **OPEN TO OPPORTUNITIES**
 
 </div>
