@@ -48,7 +48,7 @@ and building reliable solutions using modern technologies.
 <b>KUBERNETES</b> &nbsp; • &nbsp;
 <b>LINUX</b>
 </p>
-```
+
 **HYDERABAD, INDIA** &nbsp; | &nbsp; **B.TECH GRADUATE** &nbsp; | &nbsp; **OPEN TO OPPORTUNITIES**
 
 </div>
