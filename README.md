@@ -1,20 +1,16 @@
 # Naga Venkatesh Thotakura
 
+```html
 <div align="center">
 
+<!-- HERO BANNER -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,40:172554,75:1E3A8A,100:0891B2&text=NAGA%20VENKATESH%20THOTAKURA&fontColor=FFFFFF&fontSize=34&fontAlignY=43&animation=fadeIn&stroke=38BDF8&strokeWidth=1" />
 
-<br/>
-
+<!-- TYPING ANIMATION -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=CLOUD+%26+DEVOPS+ENGINEER;AWS+%7C+TERRAFORM+%7C+KUBERNETES;INFRASTRUCTURE+%7C+AUTOMATION+%7C+CLOUD" />
 
-<br/><br/>
-
-<a href="https://github.com/venkatesh762004"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:t.venkatesh0706@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<br/><br/>
+</div>
+```
 
 **HYDERABAD, INDIA** &nbsp; | &nbsp; **B.TECH GRADUATE** &nbsp; | &nbsp; **OPEN TO OPPORTUNITIES**
 
