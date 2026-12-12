@@ -1,173 +1,202 @@
-&#x20;\<div align="center">
+# Naga Venkatesh Thotakura
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=240&color=0:080B18,45:172554,100:4338CA&text=Naga%20Venkatesh%20Thotakura&fontColor=FFFFFF&fontSize=38&fontAlignY=45&animation=fadeIn&stroke=38BDF8&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=240\&color=0:080B18,45:172554,100:4338CA\&text=Naga%20Venkatesh%20Thotakura\&fontColor=FFFFFF\&fontSize=38\&fontAlignY=45\&animation=fadeIn\&stroke=38BDF8\&strokeWidth=1)" />
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=CLOUD+%26+DEVOPS+ENGINEER;AWS+%7C+TERRAFORM+%7C+KUBERNETES;AUTOMATE.+DEPLOY.+MONITOR.+IMPROVE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=CLOUD+%26+DEVOPS+ENGINEER;AWS+%7C+TERRAFORM+%7C+KUBERNETES;AUTOMATE.+DEPLOY.+MONITOR.+IMPROVE)." />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,40:172554,75:1E3A8A,100:0891B2&text=NAGA%20VENKATESH%20THOTAKURA&fontColor=FFFFFF&fontSize=34&fontAlignY=43&animation=fadeIn&stroke=38BDF8&strokeWidth=1" />
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/venkatesh762004](https://github.com/venkatesh762004)">
-\<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/](https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="mailto\:t.venkatesh0706\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-7C3AED?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=CLOUD+%26+DEVOPS+ENGINEER;AWS+%7C+TERRAFORM+%7C+KUBERNETES;INFRASTRUCTURE+%7C+AUTOMATION+%7C+CLOUD" />
 
-**Hyderabad, India** · **B.Tech Graduate** · **Open to Cloud & DevOps Opportunities**
+<br/><br/>
 
-\</div>
+<a href="https://github.com/venkatesh762004"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:t.venkatesh0706@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
----
+<br/><br/>
 
-### `01 / WHO AM I`
+**HYDERABAD, INDIA** &nbsp; | &nbsp; **B.TECH GRADUATE** &nbsp; | &nbsp; **OPEN TO OPPORTUNITIES**
 
-```bash
-venkatesh@cloud:~$ whoami
+</div>
 
-Cloud & DevOps Engineer
-Focused on building, automating and managing
-reliable cloud infrastructure.
+<br/>
 
-venkatesh@cloud:~$ cat interests.txt
+## ABOUT
 
-> AWS Cloud Infrastructure
-> Infrastructure as Code
-> Containers & Kubernetes
-> CI/CD Automation
-> Monitoring & Linux Administration
-```
+I'm a Cloud & DevOps Engineer passionate about building cloud infrastructure, automating deployments, and improving application delivery.
 
-I enjoy turning infrastructure challenges into practical solutions. I learn by building projects, troubleshooting deployments, and experimenting with cloud-native technologies.
+I focus on practical implementation of AWS services, Infrastructure as Code, containerization, Linux administration, and CI/CD workflows.
 
----
+My goal is to build reliable, scalable infrastructure through continuous learning and hands-on engineering.
 
-### `02 / TECHNOLOGY STACK`
+<br/>
 
-\<div align="center">
+## TECHNOLOGY TOOLKIT
 
-**CLOUD**
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" />
+### CLOUD & INFRASTRUCTURE
 
-**INFRASTRUCTURE & AUTOMATION**
+<img src="https://skillicons.dev/icons?i=aws,terraform" />
 
-\<img src="[https://skillicons.dev/icons?i=terraform,ansible,jenkins,githubactions](https://skillicons.dev/icons?i=terraform,ansible,jenkins,githubactions)" />
+### DEVOPS & AUTOMATION
 
-**CONTAINERS & ORCHESTRATION**
+<img src="https://skillicons.dev/icons?i=jenkins,ansible,githubactions,git" />
 
-\<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" />
+### CONTAINERS & ORCHESTRATION
 
-**SYSTEMS & DEVELOPMENT**
+<img src="https://skillicons.dev/icons?i=docker,kubernetes" />
 
-\<img src="[https://skillicons.dev/icons?i=linux,python,bash,git,github,java](https://skillicons.dev/icons?i=linux,python,bash,git,github,java)" />
+### SYSTEMS & PROGRAMMING
 
-\</div>
+<img src="https://skillicons.dev/icons?i=linux,python,bash,java,github" />
 
-**AWS Services:** EC2 · VPC · S3 · IAM · RDS · Route 53 · ALB · CloudWatch · Lambda · API Gateway · CloudFront · DynamoDB · Cognito · SQS
+</div>
 
----
+**AWS ECOSYSTEM**
 
-### `03 / SELECTED PROJECTS`
+`EC2` `VPC` `S3` `IAM` `RDS` `Route 53` `ALB` `CloudWatch` `Lambda` `API Gateway` `CloudFront` `DynamoDB` `Cognito` `SQS`
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+**ADDITIONAL TOOLS**
 
-**01 — Serverless E-Commerce on AWS**
+`Maven` `SonarQube` `NGINX` `Grafana` `Node Exporter`
 
-A serverless application built with AWS managed services and Terraform.
+<br/>
 
-`AWS Lambda` `API Gateway` `Cognito` `DynamoDB` `S3` `CloudFront` `SQS`
+## SELECTED WORK
 
-[↗ Explore Repository](https://github.com/venkatesh762004/optimized-serverless-ecommerce-aws)
+<div align="center">
 
-\</td> \<td width="50%" valign="top">
+**01 — CLOUD ARCHITECTURE**
 
-**02 — Kubernetes Ingress Deployment**
+</div>
 
-Path-based application routing using Amazon EKS and NGINX Ingress.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AWS Serverless E-Commerce
+
+A serverless e-commerce application using managed AWS services and Terraform-based infrastructure.
+
+<img src="https://skillicons.dev/icons?i=aws,terraform,python" />
+
+`Lambda` `API Gateway` `Cognito` `DynamoDB` `S3` `CloudFront` `SQS`
+
+[EXPLORE PROJECT ↗](https://github.com/venkatesh762004/optimized-serverless-ecommerce-aws)
+
+</td>
+<td width="50%" valign="top">
+
+### Kubernetes Ingress Deployment
+
+Path-based application routing using Amazon EKS and NGINX Ingress Controller.
+
+<img src="https://skillicons.dev/icons?i=kubernetes,docker,aws" />
 
 `EKS` `Kubernetes` `NGINX` `ECR`
 
-[↗ Explore Repository](https://github.com/venkatesh762004/Kubernetes-Ingress-Path-Based-Deployment)
+[EXPLORE PROJECT ↗](https://github.com/venkatesh762004/Kubernetes-Ingress-Path-Based-Deployment)
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+</table>
 
-**03 — Terraform AWS OIDC CI/CD**
+<div align="center">
 
-GitHub Actions authentication to AWS using OpenID Connect and Terraform.
+**02 — AUTOMATION & DELIVERY**
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Terraform AWS OIDC CI/CD
+
+GitHub Actions workflows with AWS authentication through OpenID Connect.
+
+<img src="https://skillicons.dev/icons?i=terraform,githubactions,aws" />
 
 `Terraform` `AWS IAM` `GitHub Actions` `OIDC`
 
-[↗ Explore Repository](https://github.com/venkatesh762004/terraform-aws-oidc-cicd)
+[EXPLORE PROJECT ↗](https://github.com/venkatesh762004/terraform-aws-oidc-cicd)
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-**04 — Ansible Monitoring Stack**
+### Ansible Monitoring Stack
 
-Infrastructure automation and Node Exporter monitoring setup.
+Infrastructure configuration and monitoring using Ansible, Node Exporter, and Grafana.
+
+<img src="https://skillicons.dev/icons?i=ansible,linux" />
 
 `Ansible` `Linux` `Node Exporter` `Grafana`
 
-[↗ Explore Repository](https://github.com/venkatesh762004/ansible-monitoring-stack)
+[EXPLORE PROJECT ↗](https://github.com/venkatesh762004/ansible-monitoring-stack)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+</table>
 
-**05 — FoodieX Docker Website**
+<div align="center">
 
-A static website containerized with Docker and served using NGINX on EC2.
+**03 — CONTAINERIZATION**
+
+</div>
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+### FoodieX — Docker Static Website
+
+A static food-ordering website containerized with Docker and served using NGINX on AWS EC2.
+
+<img src="https://skillicons.dev/icons?i=docker,nginx,aws" />
 
 `Docker` `NGINX` `EC2` `Linux`
 
-[↗ Explore Repository](https://github.com/venkatesh762004/foodiex-docker-static-website)
+[EXPLORE PROJECT ↗](https://github.com/venkatesh762004/foodiex-docker-static-website)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+</tr>
+</table>
 
-**CURRENT FOCUS**
+<br/>
 
-Continuously improving my practical knowledge of cloud infrastructure, Kubernetes, automation, and deployment workflows.
+## GITHUB INSIGHTS
 
-`Learn` `Build` `Troubleshoot` `Improve`
+<div align="center">
 
-\</td>
-\</tr>
-\</table>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=venkatesh762004&show_icons=true&hide_border=true&bg_color=080B18&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" />
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=venkatesh762004&layout=compact&hide_border=true&bg_color=080B18&title_color=38BDF8&text_color=CBD5E1" />
 
-### `04 / GITHUB ACTIVITY`
+<br/><br/>
 
-\<div align="center">
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=venkatesh762004&bg_color=080B18&color=38BDF8&line=6366F1&point=FFFFFF&area=true&hide_border=true" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=venkatesh762004&show_icons=true&hide_border=true&bg_color=080B18&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=venkatesh762004\&show_icons=true\&hide_border=true\&bg_color=080B18\&title_color=38BDF8\&icon_color=818CF8\&text_color=CBD5E1)" />
+</div>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=venkatesh762004&layout=compact&hide_border=true&bg_color=080B18&title_color=38BDF8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=venkatesh762004\&layout=compact\&hide_border=true\&bg_color=080B18\&title_color=38BDF8\&text_color=CBD5E1)" />
+<br/>
 
-\<img width="90%" src="[https://github-readme-activity-graph.vercel.app/graph?username=venkatesh762004&bg_color=080B18&color=38BDF8&line=6366F1&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=venkatesh762004\&bg_color=080B18\&color=38BDF8\&line=6366F1\&point=FFFFFF\&area=true\&hide_border=true)" />
+## LET'S CONNECT
 
-\</div>
+<div align="center">
 
----
+**BUILDING. AUTOMATING. LEARNING. IMPROVING.**
 
-### `05 / LET'S CONNECT`
+Open to entry-level opportunities in Cloud Engineering, DevOps, Cloud Support, and Site Reliability Engineering.
 
-\<div align="center">
+<br/>
 
-**Building my career one deployment at a time.**
+<a href="https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/"><img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:t.venkatesh0706@gmail.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-334155?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-Open to entry-level opportunities in Cloud Engineering, DevOps, Cloud Support and SRE.
+<br/><br/>
 
-\<a href="[https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/](https://www.linkedin.com/in/naga-venkatesh-thotakura-156724291/)">LINKEDIN\</a>   •  
-\<a href="[https://github.com/venkatesh762004](https://github.com/venkatesh762004)">GITHUB\</a>   •  
-\<a href="mailto\:t.venkatesh0706\@gmail.com">EMAIL\</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:172554,100:020617&height=120&section=footer" />
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:4338CA,50:172554,100:080B18&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4338CA,50:172554,100:080B18\&height=110\&section=footer)" />
-
-\</div>
+</div>
