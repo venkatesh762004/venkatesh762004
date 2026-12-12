@@ -49,7 +49,7 @@ and building reliable solutions using modern technologies.
 <b>LINUX</b>
 </p>
 
-**HYDERABAD, INDIA** &nbsp; | &nbsp; **B.TECH GRADUATE** &nbsp; | &nbsp; **OPEN TO OPPORTUNITIES**
+              **HYDERABAD, INDIA** &nbsp; | &nbsp; **B.TECH GRADUATE** &nbsp; | &nbsp; **OPEN TO OPPORTUNITIES**
 
 </div>
 
